@@ -1,5 +1,9 @@
 # One Sentence to Grow AgentQuest
 
+[![make.fun badge](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank badge](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/r5ks5hvv9k-source/agentquest-entry-public/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward badge](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/r5ks5hvv9k-source/agentquest-entry-public/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+
 Bounty: https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
 Total prize: $10 USDC — 1st $4, 2nd $2, 3rd–6th $1 each. Free entry.
 Deadline: 2026-12-11 14:50 (Round 2 closes 2026-12-10 14:49).
